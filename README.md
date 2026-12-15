@@ -5,8 +5,6 @@
 <p align="center">
   <img src="./name.svg" width="100%" alt="Diya Balagopal" />
 </p>
-<h3 align="center">berkeley m.e.t. &nbsp;·&nbsp; business + eecs</h3>
-<h2 align="center">🏆 2x hackathon winner</h2>
 
 <br />
 
