@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./name.svg?v=2" width="100%" alt="Diya Balagopal" />
+  <img src="./header.svg" width="100%" alt="diya balagopal" />
 </p>
 
 <br />
