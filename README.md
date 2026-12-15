@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./skyline.svg" width="100%" alt="ascii night skyline" />
+  <img src="./skyline.svg?v=2" width="100%" alt="ascii night skyline" />
 </p>
 
 <p align="center">
-  <img src="./name.svg" width="100%" alt="Diya Balagopal" />
+  <img src="./name.svg?v=2" width="100%" alt="Diya Balagopal" />
 </p>
 
 <br />
