@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="912" height="570" viewBox="0 0 912 570">
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="530" viewBox="0 0 912 530">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#050b1f"/><stop offset="0.6" stop-color="#0b1d47"/><stop offset="1" stop-color="#12306b"/>
@@ -250,6 +250,4 @@ text{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;fon
 <rect x="817.5" y="450.0" width="6" height="6" rx="0.8" class="w f" style="animation-delay:1.19s;animation-duration:8.6s"/>
 <rect x="853.5" y="450.0" width="6" height="6" rx="0.8" class="w f" style="animation-delay:0.49s;animation-duration:7.5s"/>
 </g>
-<text x="24" y="534" class="cap ty">$ whoami  diya balagopal // berkeley m.e.t. // builder</text>
-<text x="482" y="534" class="cap cur">_</text>
 </svg>
