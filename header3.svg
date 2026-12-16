@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="140" viewBox="0 0 912 140">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1d47"/><stop offset="1" stop-color="#12306b"/></linearGradient>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>
+text{font-family:'SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre;fill:#8fb4ff}
+.n{font-size:48px;animation:type 2.0s steps(14) 0.4s both}
+.l text{font-size:16px}
+.l text.e{font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;font-size:16px}
+.l{animation:type 3.4s steps(88) 2.8s both}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.c1{fill:#ffd98a;animation:m1 2.0s steps(14) 0.4s both,hide 0s 2.8s forwards}
+@keyframes m1{from{transform:translateX(0)}to{transform:translateX(403.2px)}}
+.c2{fill:#ffd98a;opacity:0;animation:show 0s 6.2s forwards,bl 1s steps(1) 6.2s infinite}
+@keyframes hide{to{opacity:0}}
+@keyframes show{to{opacity:1}}
+@keyframes bl{0%{opacity:1}50%{opacity:0}}
+</style>
+<rect width="100%" height="100%" rx="14" fill="url(#bg)"/>
+<text x="254.4" y="66" class="n" filter="url(#g)">diya balagopal</text>
+<rect x="256.4" y="30" width="14.4" height="42" class="c1"/>
+<g class="l" filter="url(#g)">
+<text x="31.2" y="110" xml:space="preserve">$ whoami  --&gt;  berkeley met (eecs + business) </text>
+<text x="473.8" y="111" class="e">🐻</text>
+<text x="493.6" y="110" xml:space="preserve"> // builder </text>
+<text x="609.8" y="111" class="e">🚀</text>
+<text x="629.6" y="110" xml:space="preserve"> // 3x hackathon winner </text>
+<text x="861.0" y="111" class="e">🏆</text>
+</g>
+<rect x="884.8" y="98" width="5.8" height="15" class="c2"/>
+</svg>
